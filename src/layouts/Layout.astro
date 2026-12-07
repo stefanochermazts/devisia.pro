@@ -18,7 +18,7 @@ import {
   webPageJsonLd,
   type JsonLd,
 } from '../lib/seo/structuredData';
-import ChatWidget from '../components/ChatWidget.astro';
+import DevisiaWebchat from '../components/site/DevisiaWebchat.astro';
 import ThemeToggle from '../components/ui/ThemeToggle.astro';
 import LinkedInInsightTag from '../components/site/LinkedInInsightTag.astro';
 import MatomoTag from '../components/site/MatomoTag.astro';
@@ -112,8 +112,7 @@ const languageSwitchHref = customLanguageSwitchHref || defaultLanguageSwitch();
 const languageSwitchAria = lang === 'en' ? 'Switch to Italian' : "Passa all'inglese";
 
 const currentPath = normalizePath(pathName);
-const showFloatingChat =
-  (showChatWidget ?? !minimalChrome) && currentPath !== '/chat' && currentPath !== '/en/chat';
+const showFloatingChat = showChatWidget ?? !minimalChrome;
 
 const isNavItemActive = (itemPath: string) => {
   const p = currentPath;
@@ -532,7 +531,7 @@ const googleAdsId = import.meta.env.PUBLIC_GOOGLE_ADS_ID || 'AW-17995423794';
       )
     }
 
-    {showFloatingChat && <ChatWidget lang={lang} />}
+    {showFloatingChat && <DevisiaWebchat />}
 
     <script is:inline>
       (() => {
