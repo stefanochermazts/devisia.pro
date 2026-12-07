@@ -31,8 +31,10 @@
   }
 
   @media (max-width: 48rem) {
-    body:has(.mobile-sticky-cta[data-visible='true']) iframe[id^='devisia-webchat-'] {
-      bottom: calc(4.75rem + env(safe-area-inset-bottom, 0px)) !important;
+    html[data-webchat-ready='true'] iframe[id^='devisia-webchat-'] {
+      right: max(env(safe-area-inset-right, 0px), 0.75rem) !important;
+      bottom: max(env(safe-area-inset-bottom, 0px), 0.75rem) !important;
+      left: auto !important;
     }
   }
 </style>
