@@ -1,0 +1,38 @@
+---
+/**
+ * Floating Devisia assistant. The embed script appends a fixed iframe to the body.
+ * The iframe stays hidden until the widget reports it is ready, so a rejected
+ * embed does not leave a broken frame on the page.
+ */
+---
+
+<script is:inline>
+  window.addEventListener('message', (event) => {
+    if (event.origin !== 'https://ai.devisia.it') return;
+    const data = event.data;
+    if (!data || data.type !== 'devisia-webchat') return;
+    document.documentElement.setAttribute('data-webchat-ready', 'true');
+  });
+</script>
+<script
+  is:inline
+  src="https://ai.devisia.it/embed/webchat.js"
+  data-webchat="wc_Mq5CHRa4Y7FBWxd4ufQ7q3o0Z0qu6CbZ"
+  async
+></script>
+
+<style is:global>
+  iframe[id^='devisia-webchat-'] {
+    visibility: hidden;
+  }
+
+  html[data-webchat-ready='true'] iframe[id^='devisia-webchat-'] {
+    visibility: visible;
+  }
+
+  @media (max-width: 48rem) {
+    body:has(.mobile-sticky-cta[data-visible='true']) iframe[id^='devisia-webchat-'] {
+      bottom: calc(4.75rem + env(safe-area-inset-bottom, 0px)) !important;
+    }
+  }
+</style>

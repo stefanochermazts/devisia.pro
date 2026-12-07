@@ -11,34 +11,33 @@ const copy =
         eyebrow: 'Devisia Chat',
         title: 'Ask the site. Get answers you can verify.',
         signal: 'Grounded answers, visible boundaries, no black box.',
-        lead: 'A guided assistant helps you explore services, method and AI governance without hunting through every page. It answers only from public Devisia content and makes the technical perimeter visible: exported Markdown, indexed knowledge, RAG orchestration and server guardrails.',
-        cta: 'Try the chat',
-        ctaHint: 'Open a dedicated page for longer questions, or use the floating assistant while browsing.',
-        proofLabel: 'Reliability markers',
-        proofPoints: ['Markdown source', 'Server-side proxy', 'Public perimeter'],
-        pipelineLabel: 'How it stays reliable',
+        lead: 'Write as you would to someone on the team. The assistant looks through the published Devisia pages and brings the relevant parts into a straightforward answer — to understand the method, the AI perimeter, and whether we are the right partner.',
+        ctaHint: 'The assistant is the button at the bottom right, on this page and while you browse.',
+        proofLabel: 'How the chat answers',
+        proofPoints: ['Public content only', 'Answers grounded in sources', 'Protected data'],
+        pipelineLabel: 'How the chat works',
         visualWord: 'CHAT',
-        previewBadge: 'RAG',
+        previewBadge: 'SITE SOURCES',
         steps: [
           {
             id: '01',
-            title: 'Readable knowledge',
-            body: 'Public pages are exported to clean Markdown with frontmatter, so every answer starts from content that is readable, versionable and traceable.',
+            title: 'It reads what we publish',
+            body: 'The chat uses the public site: services, method, projects and articles written by the Devisia team.',
           },
           {
             id: '02',
-            title: 'Search-ready ingestion',
-            body: 'The exported content is split into retrieval chunks, letting the assistant select relevant passages before composing a reply.',
+            title: 'It finds the useful parts',
+            body: 'When you ask a question, it picks the most relevant passages from our pages, without making you search for them one by one.',
           },
           {
             id: '03',
-            title: 'RAG, behind a proxy',
-            body: 'Requests pass through a server-side proxy: the RAG stack orchestrates the agent, while credentials and tokens stay server side.',
+            title: 'It prepares a clear answer',
+            body: 'It gathers what it found and turns it into a direct answer based on the pages of the site.',
           },
           {
             id: '04',
-            title: 'Guardrails by design',
-            body: 'The chat keeps to public content, sanitises Markdown output and avoids collecting secrets or private operational data.',
+            title: 'It respects boundaries and data',
+            body: 'It answers from public information and does not ask for passwords, system access or confidential company data.',
           },
         ],
         previewUser: 'Can you explain your AI approach in plain language?',
@@ -50,8 +49,7 @@ const copy =
         title: 'Una domanda sullo schema? Chiedila al sito.',
         signal: 'Risposte chiare, basate solo su ciò che abbiamo pubblicato.',
         lead: 'Scrivi come faresti a una persona del team. La chat cerca nelle pagine Devisia e riunisce le fonti in una risposta semplice — per capire metodo, perimetro AI e se siamo il partner giusto.',
-        cta: 'Prova la chat',
-        ctaHint: 'Puoi aprire la chat completa oppure usare l’assistente mentre navighi.',
+        ctaHint: 'L’assistente è il pulsante in basso a destra: lo trovi su questa pagina e mentre navighi.',
         proofLabel: 'Come risponde la chat',
         proofPoints: ['Solo contenuti pubblici', 'Risposte basate sulle fonti', 'Dati protetti'],
         pipelineLabel: 'Come funziona la chat',
@@ -84,7 +82,6 @@ const copy =
           'Partiamo da un obiettivo concreto, definiamo dove l’AI può essere utile e fissiamo regole chiare su dati e responsabilità. Così il sistema resta sotto il controllo del tuo team.',
       };
 
-const chatHref = lang === 'en' ? '/en/chat' : '/chat';
 ---
 
 <section
@@ -101,11 +98,6 @@ const chatHref = lang === 'en' ? '/en/chat' : '/chat';
       <ul class="home-chat__proof" aria-label={copy.proofLabel}>
         {copy.proofPoints.map((point) => <li>{point}</li>)}
       </ul>
-      <p class="home-chat__actions">
-        <a class="ds-btn" data-variant="primary" data-size="lg" href={chatHref}>
-          {copy.cta}
-        </a>
-      </p>
       <p class="home-chat__cta-hint">{copy.ctaHint}</p>
     </div>
 
