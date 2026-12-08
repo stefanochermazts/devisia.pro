@@ -19,6 +19,8 @@ export interface Props {
   ctaLabel?: string;
   variant?: 'proof' | 'sport';
   lang?: 'it' | 'en';
+  /** Opens the product site in a new tab. Internal catalog pages stay in the same tab. */
+  external?: boolean;
 }
 
 const {
@@ -34,12 +36,16 @@ const {
   ctaLabel = 'Scopri',
   variant = 'proof',
   lang = 'it',
+  external = false,
 } = Astro.props;
 
 const isEn = lang === 'en';
 const statusAria = isEn ? `Status ${title}` : `Stato ${title}`;
 const tagsAria = isEn ? 'Tags' : 'Tag';
 const brandAria = isEn ? 'Product colours' : 'Colori del prodotto';
+const newTabLabel = isEn ? '(opens in a new tab)' : '(si apre in una nuova scheda)';
+const externalTarget = external ? '_blank' : undefined;
+const externalRel = external ? 'noopener noreferrer' : undefined;
 ---
 
 <article class="product-lane" data-variant={variant}>
@@ -48,7 +54,10 @@ const brandAria = isEn ? 'Product colours' : 'Colori del prodotto';
     <span class="product-lane__code" aria-hidden="true">{code}</span>
     <section class="product-lane__main">
       <h2 class="product-lane__title">
-        <a href={href}>{title}</a>
+        <a href={href} target={externalTarget} rel={externalRel}>
+          {title}
+          {external ? <span class="sr-only"> {newTabLabel}</span> : null}
+        </a>
       </h2>
       <p class="product-lane__desc">{description}</p>
       {
@@ -60,8 +69,16 @@ const brandAria = isEn ? 'Product colours' : 'Colori del prodotto';
           </ul>
         ) : null
       }
-      <a class="ds-btn product-lane__cta" data-variant="primary" data-size="lg" href={href}>
+      <a
+        class="ds-btn product-lane__cta"
+        data-variant="primary"
+        data-size="lg"
+        href={href}
+        target={externalTarget}
+        rel={externalRel}
+      >
         {ctaLabel}
+        {external ? <span class="sr-only"> {newTabLabel}</span> : null}
       </a>
     </section>
     <aside class="product-lane__aside" aria-label={statusAria}>

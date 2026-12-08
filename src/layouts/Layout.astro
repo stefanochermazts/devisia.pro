@@ -11,6 +11,7 @@ import '@fontsource-variable/manrope/wght.css';
 import '@fontsource-variable/bitter/wght.css';
 import manropeLatinWoff2 from '@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2';
 import bitterLatinWoff2 from '@fontsource-variable/bitter/files/bitter-latin-wght-normal.woff2';
+import { DEVISIA_AI_SITE_URL } from '../lib/devisiaAi';
 import { t } from '../lib/i18n';
 import {
   organizationJsonLd,
@@ -121,14 +122,17 @@ const isNavItemActive = (itemPath: string) => {
   return p === target || p.startsWith(`${target}/`);
 };
 
-/** Primary navigation (visible in header) */
-const navItems =
+/** Primary navigation (visible in header and footer). */
+type NavItem = { path: string; label: string; external?: boolean };
+
+const navItems: NavItem[] =
   lang === 'en'
     ? [
         { path: '/en/what-we-do', label: 'What we do' },
         { path: '/en/sharepoint-microsoft-365-laravel', label: 'M365 & Laravel' },
         { path: '/en/method', label: 'Method' },
         { path: '/en/products', label: 'Products' },
+        { path: DEVISIA_AI_SITE_URL, label: 'AI platform', external: true },
         { path: '/en/tools', label: 'Tools' },
         { path: '/en/blog', label: 'Insights' },
       ]
@@ -137,13 +141,18 @@ const navItems =
         { path: '/sharepoint-microsoft-365-laravel', label: 'M365 e Laravel' },
         { path: '/metodo', label: 'Metodo' },
         { path: '/prodotti', label: 'Prodotti' },
+        { path: DEVISIA_AI_SITE_URL, label: 'Piattaforma AI', external: true },
         { path: '/tools', label: 'Strumenti' },
         { path: '/blog', label: 'Approfondimenti' },
       ];
 
+const newTabLabel = lang === 'en' ? '(opens in a new tab)' : '(si apre in una nuova scheda)';
+
 const contactNavPath = lang === 'en' ? '/en/contact' : '/contatti';
 const contactNavLabel = lang === 'en' ? 'Contact' : 'Contatti';
-const footerNavItems = minimalChrome ? [] : [...navItems, { path: contactNavPath, label: contactNavLabel }];
+const footerNavItems: NavItem[] = minimalChrome
+  ? []
+  : [...navItems, { path: contactNavPath, label: contactNavLabel }];
 
 const themeToggleLabel = lang === 'en' ? 'Toggle theme' : 'Cambia tema';
 const skipLinkLabel = lang === 'en' ? 'Skip to content' : 'Vai al contenuto';
@@ -387,9 +396,12 @@ const googleAdsId = import.meta.env.PUBLIC_GOOGLE_ADS_ID || 'AW-17995423794';
                   <a
                     href={item.path}
                     class="nav-link"
-                    aria-current={isNavItemActive(item.path) ? 'page' : undefined}
+                    aria-current={!item.external && isNavItemActive(item.path) ? 'page' : undefined}
+                    target={item.external ? '_blank' : undefined}
+                    rel={item.external ? 'noopener noreferrer' : undefined}
                   >
                     {item.label}
+                    {item.external ? <span class="sr-only"> {newTabLabel}</span> : null}
                   </a>
                 </li>
               ))}
@@ -451,7 +463,14 @@ const googleAdsId = import.meta.env.PUBLIC_GOOGLE_ADS_ID || 'AW-17995423794';
                   <ul class="footer-links">
                     {footerNavItems.map((item) => (
                       <li>
-                        <a href={item.path}>{item.label}</a>
+                        <a
+                          href={item.path}
+                          target={item.external ? '_blank' : undefined}
+                          rel={item.external ? 'noopener noreferrer' : undefined}
+                        >
+                          {item.label}
+                          {item.external ? <span class="sr-only"> {newTabLabel}</span> : null}
+                        </a>
                       </li>
                     ))}
                   </ul>

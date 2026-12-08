@@ -3,6 +3,7 @@ import Layout from '../../../layouts/Layout.astro';
 import PageIntro from '../../../components/site/PageIntro.astro';
 import ProductLane from '../../../components/site/ProductLane.astro';
 import EditorialCTA from '../../../components/site/EditorialCTA.astro';
+import { DEVISIA_AI_SITE_URL } from '../../../lib/devisiaAi';
 import { breadcrumbListJsonLd } from '../../../lib/seo/structuredData';
 
 const description =
@@ -54,6 +55,19 @@ const breadcrumbs = breadcrumbListJsonLd({
           { name: 'Orange', swatch: 'orange' },
         ]}
       ctaLabel="Explore Hooplytics"
+    />
+    <ProductLane
+      lang="en"
+      code="03"
+      mark="AI"
+      variant="proof"
+      title="AI platform"
+      description="The site that presents the Devisia AI platform: assistants and webchat, distinct from the vertical products in this catalog."
+      href={DEVISIA_AI_SITE_URL}
+      external
+      statusLines={['ai.devisia.it']}
+      tags={['ai', 'assistants', 'webchat']}
+      ctaLabel="Open the platform"
     />
   </section>
 
