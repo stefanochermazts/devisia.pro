@@ -1,5 +1,6 @@
 ---
 import { AUDITREADY_SITE_URL } from '../../lib/auditready';
+import { DEVISIA_AI_SITE_URL } from '../../lib/devisiaAi';
 import Layout from '../../layouts/Layout.astro';
 import ProcessSheet from '../../components/site/ProcessSheet.astro';
 import EditorialCTA from '../../components/site/EditorialCTA.astro';
@@ -93,6 +94,29 @@ const breadcrumbs = breadcrumbListJsonLd({
   </section>
 
   <HomeChatSection lang="en" />
+
+  <section class="ds-container sheet-section" aria-labelledby="home-ai">
+    <section class="sheet-titleblock">
+      <p class="sheet-section__kicker">Platform · Devisia AI</p>
+      <h2 id="home-ai" class="site-h2">The Devisia AI platform</h2>
+      <p class="site-lead" style="margin:0">
+        Assistants and webchat we work with, including the one on these pages. The dedicated site presents the platform.
+      </p>
+      <p>
+        <a
+          class="ds-btn"
+          data-variant="primary"
+          data-size="lg"
+          href={DEVISIA_AI_SITE_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Open the AI platform
+          <span class="sr-only"> (opens in a new tab)</span>
+        </a>
+      </p>
+    </section>
+  </section>
 
   <section class="ds-container sheet-section" aria-labelledby="home-ar">
     <section class="sheet-titleblock">
