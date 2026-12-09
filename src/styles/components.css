@@ -301,26 +301,40 @@
   }
 
   .nav-menu--site {
-    flex-wrap: wrap;
+    /* One baseline. Wrapping orphans Contatti on the right; the bar switches
+       to the menu button before the Italian labels stop fitting. */
+    flex-wrap: nowrap;
     justify-content: flex-end;
-    row-gap: var(--ds-space-2);
-    gap: var(--ds-space-5);
+    gap: var(--ds-space-4);
   }
 
-  @media (min-width: 64.01rem) {
-    /* Baseline row: keeps “Contatti” aligned with text links despite border /
-       bold weight (center alignment was nudging the CTA visually upward). */
+  @media (min-width: 75rem) {
+    /* The wordmark yields a little height so eight labels and Contatti share
+       one baseline inside the 75rem container. display:contents dropped the
+       flex gap in Chrome and let Contatti fall onto its own row. */
+    .nav-brand .logo-img--word {
+      height: 3rem;
+      max-height: 3rem;
+      width: auto;
+    }
+
     .nav-menu--site {
-      align-items: baseline;
+      align-items: center;
+      gap: 0.65rem;
     }
 
     .nav-menu--site > li {
-      display: contents;
+      display: flex;
+      flex-shrink: 0;
     }
 
     .nav-menu--site .nav-link {
-      font-size: var(--ds-text-sm);
+      font-size: 0.9rem;
       min-height: 2.35rem;
+      /* The global link rule uses a negative margin as a hit area. In this
+         row it eats the gap and the labels collide. */
+      margin: 0;
+      padding-inline: 0.25rem;
     }
   }
 
@@ -577,26 +591,34 @@
     }
   }
 
-  /* Switch to hamburger earlier to avoid nav items wrapping around ~1024px */
-  @media (max-width: 64rem) {
+  /* Inline links fit on one row only once the container is at its max
+     (75rem). Below that, Contatti drops onto a second line. */
+  @media (max-width: 74.99rem) {
     .nav-container {
       flex-direction: row;
       align-items: center;
+      /* Closed, the menu is display:none, so the bar stays one row.
+         Open, the list’s 100% basis drops it under the logo. */
       flex-wrap: wrap;
     }
     .nav-brand {
       min-width: 0;
+      flex: 1 1 auto;
     }
     .nav-brand .logo {
+      min-width: 0;
+      flex: 1 1 auto;
       max-width: 100%;
       gap: var(--ds-space-1);
     }
     .nav-toggle {
       display: inline-flex;
       margin-left: auto;
-      align-self: center; /* Ensure vertical alignment with logo */
+      align-self: center;
+      flex-shrink: 0;
     }
     .nav-menu {
+      flex: 1 0 100%;
       width: 100%;
       flex-direction: column;
       align-items: stretch;
@@ -618,8 +640,9 @@
     }
     .logo-img--word,
     .nav-brand .logo-img--word {
-      max-width: min(17rem, 60vw);
-      height: 3rem;
+      max-width: min(17rem, 100%);
+      max-height: 3rem;
+      height: auto;
       width: auto;
     }
     /* Ensure monogram maintains square aspect ratio on mobile */
@@ -636,8 +659,9 @@
       }
       .logo-img--word,
       .nav-brand .logo-img--word {
-        height: 2.65rem;
-        width: min(15rem, 64vw);
+        height: auto;
+        max-height: 2.65rem;
+        width: auto;
         max-width: 100%;
       }
       .logo-img--mark {
