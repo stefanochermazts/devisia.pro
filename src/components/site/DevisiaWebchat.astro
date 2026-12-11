@@ -4,6 +4,12 @@
  * The iframe stays hidden until the widget reports it is ready, so a rejected
  * embed does not leave a broken frame on the page.
  */
+interface Props {
+  /** Widget id. The public site uses the default; unlisted pages can pass another. */
+  webchatId?: string;
+}
+
+const { webchatId = 'wc_Mq5CHRa4Y7FBWxd4ufQ7q3o0Z0qu6CbZ' } = Astro.props;
 ---
 
 <script is:inline>
@@ -17,7 +23,7 @@
 <script
   is:inline
   src="https://ai.devisia.it/embed/webchat.js"
-  data-webchat="wc_Mq5CHRa4Y7FBWxd4ufQ7q3o0Z0qu6CbZ"
+  data-webchat={webchatId}
   async
 ></script>
 
