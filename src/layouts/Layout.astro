@@ -45,6 +45,8 @@ export interface Props {
   minimalChrome?: boolean;
   /** Overrides the default floating chat visibility. */
   showChatWidget?: boolean;
+  /** Replaces the site-wide webchat on this page only. */
+  webchatId?: string;
 }
 
 const {
@@ -60,6 +62,7 @@ const {
   containMain = true,
   minimalChrome = false,
   showChatWidget,
+  webchatId,
 } = Astro.props;
 
 const siteName = 'Devisia';
@@ -550,7 +553,7 @@ const googleAdsId = import.meta.env.PUBLIC_GOOGLE_ADS_ID || 'AW-17995423794';
       )
     }
 
-    {showFloatingChat && <DevisiaWebchat />}
+    {showFloatingChat && <DevisiaWebchat webchatId={webchatId} />}
 
     <script is:inline>
       (() => {

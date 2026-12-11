@@ -1,0 +1,23 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageIntro from '../components/site/PageIntro.astro';
+
+const webchatId = 'wc_N4qYFi6yRfjXU4gfK84nMkI8RldPQ1Wx';
+const title = 'Anteprima chat';
+const description =
+  'Pagina non indicizzata: il pulsante in basso a destra apre un webchat diverso da quello del resto del sito.';
+---
+
+<Layout
+  {title}
+  {description}
+  webchatId={webchatId}
+  languageSwitchHref="/en/anteprima-chat"
+  alternatePaths={{ it: '/anteprima-chat', en: '/en/anteprima-chat' }}
+>
+  <meta slot="head" name="robots" content="noindex, nofollow" />
+  <PageIntro
+    h1="Un assistente, solo su questa pagina"
+    lede="Il pulsante in basso a destra apre un webchat diverso da quello pubblicato sul resto del sito. La pagina non è nel menu."
+  />
+</Layout>
