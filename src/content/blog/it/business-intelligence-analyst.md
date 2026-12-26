@@ -1,9 +1,8 @@
 ---
 title: Il ruolo del Business Intelligence Analyst
 description: >-
-  Una guida pratica per CTO sul ruolo del Business Intelligence Analyst. Scopri
-  come trasforma i dati in strategia attraverso competenze chiave, strumenti e
-  workflow operativi.
+  Il ruolo del Business Intelligence Analyst spiegato ai CTO: competenze chiave,
+  strumenti e workflow operativi per trasformare i dati in strategia.
 pubDate: 2026-02-01T07:33:25.049Z
 heroImage: >-
   https://cdn.outrank.so/66a41ce6-7698-4d58-8459-ed7623e4e974/6a04b01c-f293-48b3-82a8-767361c2e558/business-intelligence-analyst-sketch-guide.jpg

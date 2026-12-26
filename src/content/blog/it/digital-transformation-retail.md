@@ -1,9 +1,8 @@
 ---
 title: Trasformazione digitale nel retail per technical leader
 description: >-
-  Scopri una guida pragmatica alla trasformazione digitale nel retail, con
-  architetture operative, casi d’uso AI ad alto impatto e roadmap progressive
-  pensate per tech leader.
+  Trasformazione digitale nel retail per tech leader: architetture operative,
+  casi d’uso AI ad alto impatto e roadmap progressive.
 pubDate: 2026-02-10T07:48:41.433Z
 heroImage: >-
   https://cdn.outrank.so/66a41ce6-7698-4d58-8459-ed7623e4e974/00b1f489-10ce-42ef-bbd7-78076b31e486/digital-transformation-retail-guide-cover.jpg

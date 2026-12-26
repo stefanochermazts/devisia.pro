@@ -1,9 +1,8 @@
 ---
 title: Guida pragmatica alla trasformazione digitale nel retail
 description: >-
-  Una guida per CTO sulla trasformazione digitale nel retail. Scopri
-  architetture pragmatiche, integrazione dell’AI e delivery incrementale per
-  sistemi scalabili e sicuri.
+  Trasformazione digitale nel retail, guida per CTO: architetture pragmatiche,
+  integrazione dell’AI e delivery incrementale per sistemi scalabili e sicuri.
 pubDate: 2026-02-26T09:38:12.290Z
 heroImage: >-
   https://cdnimg.co/66a41ce6-7698-4d58-8459-ed7623e4e974/0c9ceda4-018e-4343-8a43-e3289f5232dc/digital-transformation-in-retail-sketch-flatlay.jpg

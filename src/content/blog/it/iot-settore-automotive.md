@@ -1,9 +1,8 @@
 ---
 title: L’Internet of Things nei sistemi automotive
 description: >-
-  Esplora l’Internet of Things nel settore automotive con una guida pragmatica
-  su architettura, sicurezza e integrazione dell’AI per technical leader e
-  product leader.
+  L’Internet of Things nel settore automotive: guida pragmatica ad architettura,
+  sicurezza e integrazione dell’AI per technical leader e product leader.
 pubDate: 2026-02-12T07:55:01.895Z
 heroImage: >-
   https://cdn.outrank.so/66a41ce6-7698-4d58-8459-ed7623e4e974/c9271fd2-ef2b-456e-a2b3-01f28fd1c58f/internet-of-things-automotive-automotive-sketches.jpg

@@ -1,9 +1,8 @@
 ---
-title: Guida pratica alle società di consulenza per la cyber security
+title: 'Società di consulenza cyber security: guida alla scelta'
 description: >-
-  Quando conviene affidarsi a una società di consulenza per la cyber security e
-  in che modo sceglierla? Questa guida per tech leader illustra servizi, costi e
-  una checklist operativa per SaaS e AI.
+  Quando affidarsi a una società di consulenza per la cyber security e come
+  sceglierla: servizi, costi e una checklist operativa per SaaS e AI.
 pubDate: 2026-02-28T09:56:08.479Z
 heroImage: >-
   https://cdnimg.co/66a41ce6-7698-4d58-8459-ed7623e4e974/6bf9fef1-0fdc-4d04-89e8-591b728b0ae1/cyber-security-consultancies-guide-title.jpg

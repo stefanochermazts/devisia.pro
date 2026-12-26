@@ -1,8 +1,8 @@
 ---
-title: 'Codice di Condotta: una guida pratica per team di'
+title: 'Codice di condotta: guida pratica per team software e AI'
 description: >-
-  Impara a predisporre un codice di condotta pratico per il tuo team software ed
-  AI.
+  Come scrivere un codice di condotta utile a un team software e AI: dai
+  principi etici a scelte architetturali, tecniche e organizzative verificabili.
 translationSlug: code-of-conduct-a-practical-guide-for-engineering-and-ai-teams
 pubDate: 2026-01-18T16:45:44.575Z
 author: Stefano Chermaz

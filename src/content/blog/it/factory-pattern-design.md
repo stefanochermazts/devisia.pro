@@ -1,5 +1,5 @@
 ---
-title: 'Factory Pattern Design: guida alla creazione di oggetti disaccoppiati'
+title: 'Factory Pattern Design: creare oggetti disaccoppiati'
 description: >-
   Scopri il factory pattern design per disaccoppiare la creazione degli oggetti,
   migliorare la manutenibilità e progettare software scalabile ed estendibile.

@@ -1,9 +1,8 @@
 ---
-title: 'Valutazione del legittimo interesse: una guida pratica passo dopo passo'
+title: 'Valutazione del legittimo interesse (LIA): guida pratica'
 description: >-
-  Scopri come condurre una valutazione del legittimo interesse (LIA) ai sensi
-  del GDPR con una guida pratica e passo dopo passo. Include modelli per il test
-  di bilanciamento ed esempi di AI.
+  Come condurre una valutazione del legittimo interesse (LIA) ai sensi del GDPR:
+  guida passo dopo passo, modelli per il test di bilanciamento ed esempi di AI.
 pubDate: 2026-04-09T08:37:29.590Z
 heroImage: >-
   https://cdnimg.co/66a41ce6-7698-4d58-8459-ed7623e4e974/73b2b40c-3199-4cb5-abd5-5a8b6d8749ea/legitimate-interest-assessment-office-illustration.jpg

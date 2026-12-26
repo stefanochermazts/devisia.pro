@@ -1,9 +1,8 @@
 ---
-title: 'Template di accordo di riservatezza: guida per'
+title: Modello di accordo di riservatezza (NDA) per software e AI
 description: >-
-  Scarica il nostro template collaudato di accordo di riservatezza per progetti
-  software e AI. Proteggi proprietà intellettuale e dati sensibili nel panorama
-  tech di oggi. Download 2026!
+  Perché un modello di accordo di riservatezza generico non basta per progetti
+  software e AI, e come adattarlo per proteggere dati e proprietà intellettuale.
 pubDate: 2026-03-25T10:06:48.067Z
 heroImage: >-
   https://cdnimg.co/66a41ce6-7698-4d58-8459-ed7623e4e974/91a5589c-4148-49c7-92b9-18437e00b2f4/confidentiality-agreement-template-document-sketch.jpg

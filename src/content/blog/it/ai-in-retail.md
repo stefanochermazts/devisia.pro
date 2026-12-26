@@ -1,9 +1,8 @@
 ---
 title: Guida per CTO all’implementazione dell’AI nei sistemi retail
 description: >-
-  Una guida per CTO all’implementazione dell’AI nel retail. Scopri come
-  costruire personalizzazione e operations guidate dall’AI con pattern
-  architetturali pratici e strategie di ROI.
+  Guida per CTO all’AI nel retail: come costruire personalizzazione e operations
+  guidate dall’AI, con pattern architetturali pratici e strategie di ROI.
 pubDate: 2026-03-05T10:09:45.339Z
 heroImage: >-
   https://cdnimg.co/66a41ce6-7698-4d58-8459-ed7623e4e974/16490671-b74b-4786-a571-ab586595a970/ai-in-retail-transformation-guide.jpg

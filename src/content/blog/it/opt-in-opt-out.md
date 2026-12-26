@@ -1,9 +1,8 @@
 ---
 title: Guida dell’architetto all’opt-in e all’opt-out
 description: >-
-  Una guida pragmatica ai framework opt-in e opt-out. Scopri come progettare la
-  gestione del consenso per garantire la conformità a GDPR e CCPA nei moderni
-  sistemi software e AI.
+  Guida ai framework opt-in e opt-out: come progettare la gestione del consenso
+  in conformità a GDPR e CCPA nei moderni sistemi software e AI.
 pubDate: 2026-03-10T09:13:07.679Z
 heroImage: >-
   https://cdnimg.co/66a41ce6-7698-4d58-8459-ed7623e4e974/29d289a0-874d-4fb2-8ad5-0b4acdf0d2a7/opt-in-opt-out-architectural-sketch.jpg

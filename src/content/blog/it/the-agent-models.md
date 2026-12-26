@@ -1,9 +1,8 @@
 ---
 title: 'I modelli agentici: costruire sistemi AI affidabili'
 description: >-
-  Esplora i modelli agentici nell’AI. Questa guida approfondisce architettura,
-  orchestrazione e governance per sistemi AI affidabili e pronti per la
-  produzione, con esempi reali.
+  I modelli agentici nell’AI: architettura, orchestrazione e governance per
+  sistemi affidabili e pronti per la produzione, con esempi reali.
 pubDate: 2026-04-07T07:40:35.602Z
 heroImage: >-
   https://cdnimg.co/66a41ce6-7698-4d58-8459-ed7623e4e974/dc68841d-e8ff-4fdd-9d02-12ebe91a2d44/the-agent-models-ai-systems.jpg

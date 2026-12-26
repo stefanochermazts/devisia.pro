@@ -1,9 +1,8 @@
 ---
 title: 'Guida per CTO: architettura di rete dei data center nel 2026'
 description: >-
-  Esplora l’architettura di rete moderna per data center. Questa guida
-  approfondisce spine-leaf, SDN e VXLAN per progettare reti scalabili e
-  resilienti per workload AI e cloud.
+  L’architettura di rete moderna per data center: spine-leaf, SDN e VXLAN per
+  progettare reti scalabili e resilienti per workload AI e cloud.
 pubDate: 2026-03-31T10:50:09.686Z
 heroImage: >-
   https://cdnimg.co/66a41ce6-7698-4d58-8459-ed7623e4e974/85dbf340-1efc-4755-9822-e1fdf7cf43ad/data-center-network-architecture-guide-sketch.jpg

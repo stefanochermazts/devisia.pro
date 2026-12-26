@@ -1,9 +1,8 @@
 ---
 title: Guida pragmatica al ruolo del Chief Technology Officer
 description: >-
-  Scopri il ruolo del moderno Chief Technology Officer. Questa guida
-  approfondisce responsabilità chiave del CTO, competenze fondamentali e il
-  contributo concreto alla creazione di valore per il business.
+  Cosa fa oggi un Chief Technology Officer: responsabilità chiave, competenze
+  fondamentali e contributo concreto alla creazione di valore per il business.
 pubDate: 2026-01-24T06:44:46.707Z
 heroImage: >-
   https://cdn.outrank.so/66a41ce6-7698-4d58-8459-ed7623e4e974/01307eac-5a71-48cc-a724-ceeb6ff92ce6/chief-technology-officer-cto-guide.jpg

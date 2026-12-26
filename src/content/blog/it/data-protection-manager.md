@@ -1,9 +1,8 @@
 ---
 title: La guida moderna al Data Protection Manager
 description: >-
-  Una guida pragmatica per CTO sul ruolo del Data Protection Manager, con focus
-  su responsabilità, integrazione dell’AI e criteri di assunzione in un’azienda
-  tech moderna.
+  Il ruolo del Data Protection Manager spiegato ai CTO: responsabilità,
+  integrazione dell’AI e criteri di assunzione in un’azienda tech moderna.
 pubDate: 2026-03-15T08:26:04.606Z
 heroImage: >-
   https://cdnimg.co/66a41ce6-7698-4d58-8459-ed7623e4e974/4e2972c9-91fe-440d-b6d1-767946a63c73/data-protection-manager-guide-title.jpg

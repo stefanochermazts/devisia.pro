@@ -1,5 +1,5 @@
 ---
-title: 'Disaster recovery pragmatico nel cloud: dalla teoria alla pratica'
+title: 'Disaster recovery nel cloud: dalla teoria alla pratica'
 description: >-
   Guida pratica al disaster recovery e al cloud computing. Scopri pattern
   architetturali, trade-off e aspetti di compliance per sistemi resilienti.

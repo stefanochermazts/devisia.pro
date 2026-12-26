@@ -1,5 +1,5 @@
 ---
-title: 'Art. 58 GDPR: spiegazione dei poteri dell’Autorità di controllo'
+title: 'Art. 58 GDPR: i poteri dell’Autorità di controllo'
 description: >-
   Comprendi l’Art. 58 GDPR: poteri dell’Autorità di controllo, indagini e
   sanzioni spiegati per team di engineering, product e AI.

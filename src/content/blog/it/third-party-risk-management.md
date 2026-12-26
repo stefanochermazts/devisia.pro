@@ -1,5 +1,5 @@
 ---
-title: Padroneggiare il third party risk management per il 2026
+title: 'Third party risk management: guida per il 2026'
 description: >-
   Padroneggia il third party risk management. Identifica, valuta e mitiga i
   rischi dei fornitori in SaaS, AI e supply chain con strategie concrete e

@@ -1,9 +1,8 @@
 ---
-title: Indicatori di performance marketing pragmatici per il B2B
+title: Indicatori di performance marketing per il B2B
 description: >-
-  Una guida per tech leader sugli indicatori di performance marketing che
-  generano valore di business. Scopri come superare le vanity metrics e misurare
-  ciò che conta davvero.
+  Gli indicatori di performance marketing che generano valore di business: come
+  superare le vanity metrics e misurare ciò che conta. Guida per tech leader.
 pubDate: 2026-03-08T08:13:35.195Z
 heroImage: >-
   https://cdnimg.co/66a41ce6-7698-4d58-8459-ed7623e4e974/a79914ea-9e10-43d8-b460-87e79bdf9691/marketing-performance-indicators-title.jpg

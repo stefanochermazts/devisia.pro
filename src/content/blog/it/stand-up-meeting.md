@@ -1,9 +1,8 @@
 ---
-title: Come gestire uno stand up meeting che valorizza il lavoro tecnico
+title: Come gestire uno stand-up meeting utile al team tecnico
 description: >-
-  Trasforma lo stand up meeting quotidiano da semplice aggiornamento di stato a
-  rituale agile ad alto impatto. Una guida pragmatica per team software e
-  product, senza fronzoli.
+  Trasforma lo stand-up meeting quotidiano da aggiornamento di stato a rituale
+  agile ad alto impatto: guida pragmatica per team software e product.
 pubDate: 2026-02-05T07:47:04.515Z
 heroImage: >-
   https://cdn.outrank.so/66a41ce6-7698-4d58-8459-ed7623e4e974/17adf0ff-c807-4977-916d-67589a48e37f/stand-up-meeting-workspace.jpg

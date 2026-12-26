@@ -1,9 +1,9 @@
 ---
-title: 'Guida CTO: SOA, architettura orientata ai servizi spiegata'
+title: 'SOA, architettura orientata ai servizi: guida per CTO'
 description: >-
-  Una guida pratica alla SOA, Service Oriented Architecture, pensata per CTO.
-  Scopri principi fondamentali, pattern architetturali e valore strategico per
-  progettare sistemi enterprise scalabili.
+  Guida pratica alla SOA (Service-Oriented Architecture) per CTO: principi
+  fondamentali, pattern architetturali e valore per sistemi enterprise
+  scalabili.
 pubDate: 2026-02-24T10:32:04.664Z
 heroImage: >-
   https://cdnimg.co/66a41ce6-7698-4d58-8459-ed7623e4e974/cf6a63c1-1a78-44cb-843a-34cc1f308e57/soa-service-oriented-architecture-guide-illustration.jpg

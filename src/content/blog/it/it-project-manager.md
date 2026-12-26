@@ -1,9 +1,8 @@
 ---
-title: 'IT Project Manager: guida per founder alla figura tecnica'
+title: 'IT Project Manager: guida al ruolo per founder e CTO'
 description: >-
-  Una guida pragmatica per founder e CTO sul ruolo dell’IT project manager
-  moderno. Scopri responsabilità chiave, competenze essenziali e quando
-  assumerlo per favorire il successo.
+  Cosa fa un IT project manager moderno: responsabilità chiave, competenze
+  essenziali e quando assumerlo. Una guida pragmatica per founder e CTO.
 pubDate: 2026-01-27T07:10:35.825Z
 heroImage: >-
   https://cdn.outrank.so/66a41ce6-7698-4d58-8459-ed7623e4e974/f60f8266-53dd-471c-9e53-4bc8d0f14630/it-project-manager-project-management.jpg

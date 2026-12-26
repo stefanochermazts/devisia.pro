@@ -1,9 +1,8 @@
 ---
 title: Articolo 14 GDPR per i sistemi software
 description: >-
-  Una guida B2B concreta all'Articolo 14 GDPR. Scopri i requisiti tecnici per i
-  dati raccolti indirettamente e come implementare la conformità nei sistemi
-  software.
+  Guida concreta all’Articolo 14 GDPR: requisiti tecnici per i dati raccolti
+  indirettamente e come implementare la conformità nei sistemi software.
 pubDate: 2026-03-02T08:10:54.164Z
 heroImage: >-
   https://cdnimg.co/66a41ce6-7698-4d58-8459-ed7623e4e974/d229821d-06c6-4bd0-aa52-d9ec267ff512/article-14-gdpr-software-guide.jpg

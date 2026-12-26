@@ -1,9 +1,8 @@
 ---
 title: Guida pragmatica alle informazioni personali identificabili
 description: >-
-  Comprendi le informazioni personali identificabili da una prospettiva
-  engineering. Scopri come gestire i rischi, garantire la conformità e
-  progettare sistemi sicuri e privacy-first.
+  Informazioni personali identificabili (PII) dal punto di vista engineering:
+  gestire i rischi, garantire la conformità e progettare sistemi privacy-first.
 pubDate: 2026-02-16T09:36:35.582Z
 heroImage: >-
   https://cdnimg.co/66a41ce6-7698-4d58-8459-ed7623e4e974/182f6171-700c-4334-a67d-27423dc27abc/personal-identifiable-information-concept-diagram.jpg

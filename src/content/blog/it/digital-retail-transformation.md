@@ -1,9 +1,8 @@
 ---
 title: Guida pragmatica alla trasformazione digitale del retail
 description: >-
-  Una guida pragmatica alla trasformazione digitale del retail. Scopri come
-  realizzare sistemi retail manutenibili con AI, architettura headless e analisi
-  dati robuste.
+  Guida alla trasformazione digitale del retail: come realizzare sistemi
+  manutenibili con AI, architettura headless e analisi dei dati robusta.
 pubDate: 2026-02-02T07:08:57.725Z
 heroImage: >-
   https://cdn.outrank.so/66a41ce6-7698-4d58-8459-ed7623e4e974/93db303e-c726-4be8-9064-f63e39824194/digital-retail-transformation-retail-sketch.jpg

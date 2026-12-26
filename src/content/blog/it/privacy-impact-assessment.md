@@ -1,9 +1,8 @@
 ---
 title: Guida pratica alle valutazioni d'impatto sulla privacy
 description: >-
-  Una guida passo passo per condurre una Privacy Impact Assessment (PIA) per
-  software e AI. Scopri come integrare le PIA nel tuo SDLC e gestire il rischio
-  in modo efficace.
+  Come condurre una Privacy Impact Assessment (PIA) per software e AI: guida
+  passo passo per integrarla nel tuo SDLC e gestire il rischio in modo efficace.
 pubDate: 2026-02-18T10:13:51.416Z
 heroImage: >-
   https://cdnimg.co/66a41ce6-7698-4d58-8459-ed7623e4e974/feeb4712-83e4-44a1-8bb7-cd96b9676061/privacy-impact-assessment-guide-cover.jpg

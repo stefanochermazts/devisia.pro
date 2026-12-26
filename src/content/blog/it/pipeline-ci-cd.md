@@ -1,9 +1,8 @@
 ---
-title: 'CI/CD Pipeline: guida pragmatica allo sviluppo software moderno'
+title: 'Pipeline CI/CD: guida pragmatica allo sviluppo moderno'
 description: >-
-  Scopri come una pipeline CI/CD può semplificare la delivery del software
-  moderno con fasi pratiche, pattern efficaci, consigli di sicurezza e gli
-  errori più comuni da evitare.
+  Come una pipeline CI/CD semplifica la delivery del software moderno: fasi
+  pratiche, pattern efficaci, consigli di sicurezza ed errori comuni da evitare.
 pubDate: 2026-01-19T11:07:46.817Z
 heroImage: >-
   https://cdn.outrank.so/66a41ce6-7698-4d58-8459-ed7623e4e974/555983ff-8ade-4e76-8ad6-290f2cedd663/pipeline-ci-cd-book-cover.jpg

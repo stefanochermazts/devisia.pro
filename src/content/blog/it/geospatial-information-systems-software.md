@@ -1,9 +1,8 @@
 ---
 title: Software moderno per sistemi informativi geospaziali
 description: >-
-  Una guida pragmatica per i decision maker sul software moderno per i sistemi
-  informativi geospaziali. Approfondisci architetture cloud, GeoAI e le
-  decisioni build vs buy.
+  Guida al software per sistemi informativi geospaziali: architetture cloud,
+  GeoAI e scelta tra sviluppo interno e acquisto, per chi deve decidere.
 pubDate: 2026-04-06T09:39:32.759Z
 heroImage: >-
   https://cdnimg.co/66a41ce6-7698-4d58-8459-ed7623e4e974/26269f66-a00a-4e15-887a-78f92d037d1f/geospatial-information-systems-software-software-title.jpg

@@ -1,9 +1,8 @@
 ---
 title: Guida per tech leader ai Data Processing Agreement
 description: >-
-  Una guida pragmatica ai Data Processing Agreement (DPA) per tech leader.
-  Approfondisci clausole chiave, GDPR, sub-responsabili e rischi legati all'AI
-  per garantire la compliance.
+  Guida pratica ai Data Processing Agreement (DPA) per tech leader: clausole
+  chiave, obblighi GDPR, sub-responsabili e rischi legati all’AI.
 pubDate: 2026-02-15T09:25:54.981Z
 heroImage: >-
   https://cdn.outrank.so/66a41ce6-7698-4d58-8459-ed7623e4e974/d9599bc4-b664-4183-8a58-ea3cdb8a9948/data-processing-agreements-guide-title.jpg

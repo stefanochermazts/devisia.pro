@@ -1,9 +1,8 @@
 ---
 title: 'Privacy by default nel GDPR: guida per ingegneri'
 description: >-
-  Una guida pragmatica per implementare la privacy by default nel GDPR nel
-  software B2B. Scopri principi architetturali, controlli tecnici e strategie di
-  compliance.
+  Privacy by default nel GDPR, guida per software B2B: principi architetturali,
+  controlli tecnici e strategie di compliance.
 pubDate: 2026-02-17T10:17:47.927Z
 heroImage: >-
   https://cdnimg.co/66a41ce6-7698-4d58-8459-ed7623e4e974/3b478309-72ca-4f8f-9f2b-9aa4d6bb31a1/privacy-by-default-gdpr-guide-cover.jpg

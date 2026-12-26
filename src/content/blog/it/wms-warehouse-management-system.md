@@ -1,9 +1,8 @@
 ---
-title: 'Progettare un WMS moderno: guida al Warehouse'
+title: 'WMS moderno: guida al Warehouse Management System'
 description: >-
-  Una guida completa al modern WMS, il Warehouse Management System di nuova
-  generazione. Scopri architettura, strategie di implementazione e potenziale
-  dell’AI per ottimizzare i processi di magazzino.
+  Guida al Warehouse Management System (WMS) moderno: architettura, strategie di
+  implementazione e AI per ottimizzare i processi di magazzino.
 pubDate: 2026-02-08T07:44:37.190Z
 heroImage: >-
   https://cdn.outrank.so/66a41ce6-7698-4d58-8459-ed7623e4e974/b15ed9f8-28d4-4f64-9d7e-24ab249fca6a/wms-warehouse-management-system-wms-guide.jpg

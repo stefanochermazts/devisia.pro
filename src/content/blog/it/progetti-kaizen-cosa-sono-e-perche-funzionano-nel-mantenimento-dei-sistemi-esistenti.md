@@ -1,7 +1,8 @@
 ---
-title: 'Progetti Kaizen: miglioramento continuo software'
-description: |-
-  Nel mondo del software e dei prodotti digitali, l’attenzione è spesso concentrata sulla fase di sviluppo iniziale. Ma la vera complessità emerge dopo il go-live, specialmente nello sviluppo SaaS e nell'integrazione di sistemi di AI responsabile.
+title: 'Progetti Kaizen: miglioramento continuo del software'
+description: >-
+  Progetti Kaizen nel software: cosa sono e perché funzionano nel mantenimento
+  dei sistemi esistenti, con piccoli miglioramenti continui dopo il go-live.
 pubDate: 2026-01-05
 author: Stefano Chermaz
 heroImage: /uploads/progetti-kaizen.png

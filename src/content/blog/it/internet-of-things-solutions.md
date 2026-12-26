@@ -1,9 +1,9 @@
 ---
 title: Creare soluzioni Internet of Things ad alto valore
 description: >-
-  Scopri la nostra guida alle soluzioni Internet of Things. Impara a progettare
-  sistemi IoT affidabili, scalabili e sicuri, con architetture collaudate e
-  integrazione dell’AI.
+  Guida alle soluzioni Internet of Things: come progettare sistemi IoT
+  affidabili, scalabili e sicuri, con architetture collaudate e integrazione
+  dell’AI.
 pubDate: 2026-02-27T09:38:14.469Z
 heroImage: >-
   https://cdnimg.co/66a41ce6-7698-4d58-8459-ed7623e4e974/e201a55d-3b63-48b9-8744-6fd9b084db21/internet-of-things-solutions-guide-title.jpg

@@ -1,9 +1,8 @@
 ---
-title: Guida pratica per engineering team al GDPR Articolo 30 (RoPA)
+title: 'Articolo 30 GDPR (RoPA): guida pratica per team software'
 description: >-
-  Approfondisci l’Articolo 30 del GDPR con la nostra guida per software team.
-  Scopri come creare e mantenere il Registro delle attività di trattamento
-  (RoPA) con esempi pratici.
+  Guida all’Articolo 30 del GDPR per team software: come creare e mantenere il
+  Registro delle attività di trattamento (RoPA), con esempi pratici.
 pubDate: 2026-01-20T06:44:18.464Z
 heroImage: >-
   https://cdn.outrank.so/66a41ce6-7698-4d58-8459-ed7623e4e974/aaa4d3b3-b2c3-4de4-bf1b-9567abe655a2/article-30-gdpr-gdpr-guide.jpg
