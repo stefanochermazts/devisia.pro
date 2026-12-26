@@ -1,5 +1,5 @@
 ---
-title: 'Disaster Recovery nel cloud: guida pratica per'
+title: 'Disaster recovery nel cloud: architetture, RTO e RPO'
 description: >-
   Scopri il disaster recovery nel cloud con una guida pratica ad architetture,
   compromessi tra RTO e RPO e resilienza automatizzata.

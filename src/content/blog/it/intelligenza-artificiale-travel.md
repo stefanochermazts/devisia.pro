@@ -1,9 +1,8 @@
 ---
 title: Progettare sistemi di intelligenza artificiale per il travel
 description: >-
-  Una guida per CTO sulla progettazione di sistemi di intelligenza artificiale
-  affidabili per il travel. Approfondisci casi d’uso, pattern di integrazione,
-  gestione del rischio e controllo dei costi.
+  Guida per CTO ai sistemi di intelligenza artificiale per il travel: casi
+  d’uso, pattern di integrazione, gestione del rischio e controllo dei costi.
 pubDate: 2026-04-04T09:34:23.342Z
 heroImage: >-
   https://cdnimg.co/66a41ce6-7698-4d58-8459-ed7623e4e974/760027b3-cd81-427b-b176-641c216079e5/travel-artificial-intelligence-title-slide.jpg

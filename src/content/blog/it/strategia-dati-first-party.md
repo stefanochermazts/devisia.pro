@@ -1,9 +1,8 @@
 ---
 title: Strategia First-Party Data per i sistemi B2B
 description: >-
-  Una guida pratica per i leader B2B alla costruzione di una strategia
-  first-party data. Scopri come progettare, governare e integrare i dati per
-  sistemi affidabili e AI.
+  Strategia first-party data per leader B2B: come progettare, governare e
+  integrare i dati per alimentare sistemi affidabili e AI.
 pubDate: 2026-03-14T08:17:45.686Z
 heroImage: >-
   https://cdnimg.co/66a41ce6-7698-4d58-8459-ed7623e4e974/453b0ad5-db04-41ec-8b47-3b166fdb8003/first-party-data-strategy-illustration.jpg

@@ -1,9 +1,9 @@
 ---
 title: Sensori Internet of Everything per system architect
 description: >-
-  Scopri i sensori Internet of Everything con la nostra guida 2026. Impara a
-  progettare, proteggere e implementare sistemi IoE per una business
-  intelligence affidabile e guidata dall’AI.
+  Sensori Internet of Everything, guida 2026: come progettare, proteggere e
+  implementare sistemi IoE per una business intelligence affidabile e guidata
+  dall’AI.
 pubDate: 2026-03-18T12:00:50.355Z
 heroImage: >-
   https://cdnimg.co/66a41ce6-7698-4d58-8459-ed7623e4e974/977c02c5-727e-40ea-9b06-f5b313cad6bb/internet-of-everything-sensors-tech-illustration.jpg

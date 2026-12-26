@@ -1,9 +1,8 @@
 ---
 title: Progettare integrazioni sicure e scalabili con Slack
 description: >-
-  Una guida per CTO all'app web di Slack. Scopri come realizzare integrazioni
-  sicure e ad alte prestazioni con pattern architetturali avanzati per il SaaS
-  moderno.
+  L’app web di Slack spiegata ai CTO: come realizzare integrazioni sicure e ad
+  alte prestazioni con pattern architetturali per il SaaS moderno.
 pubDate: 2026-03-22T08:33:06.674Z
 heroImage: >-
   https://cdnimg.co/66a41ce6-7698-4d58-8459-ed7623e4e974/68d1ea92-0b88-48b7-be2a-87f9a211dcf1/slack-web-app-title-graphic.jpg

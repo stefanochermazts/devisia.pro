@@ -1,9 +1,8 @@
 ---
 title: Guida pratica all’art. 9 del GDPR per i sistemi software
 description: >-
-  Gestisci la conformità all’art. 9 del GDPR per i dati di categorie particolari
-  in AI e software. Una guida pratica per CTO e product leader sulla gestione
-  dei dati sensibili degli utenti.
+  Art. 9 del GDPR e categorie particolari di dati: guida pratica per CTO e
+  product leader alla gestione dei dati sensibili in software e AI.
 pubDate: 2026-03-27T09:36:40.173Z
 heroImage: >-
   https://cdnimg.co/66a41ce6-7698-4d58-8459-ed7623e4e974/46bc4ec1-999e-48fc-a039-f4d5a1f5fdb3/gdpr-art-9-ai-compliance.jpg

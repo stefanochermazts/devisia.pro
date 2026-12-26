@@ -1,9 +1,8 @@
 ---
 title: 'GDPR Art. 37: guida al DPO per i leader tecnici'
 description: >-
-  Una guida pragmatica all’Art. 37 del GDPR per tech leader. Scopri quando
-  nominare un DPO, quali rischi considerare e come impostare un framework di
-  compliance nel 2026.
+  Guida all’Art. 37 del GDPR per tech leader: quando nominare un DPO, quali
+  rischi considerare e come impostare un framework di compliance nel 2026.
 pubDate: 2026-03-09T09:13:10.739Z
 heroImage: >-
   https://cdnimg.co/66a41ce6-7698-4d58-8459-ed7623e4e974/6c872c5c-2ce6-47f3-b8d0-37d95590f2cf/gdpr-art-37-tech-guide.jpg

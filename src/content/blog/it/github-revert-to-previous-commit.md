@@ -1,9 +1,9 @@
 ---
 title: Come tornare a un commit precedente su GitHub
 description: >-
-  Impara a ripristinare in sicurezza un commit precedente su GitHub con passaggi
-  pratici per i team, per annullare le modifiche, ridurre i rischi e mantenere
-  stabile il progetto.
+  Come ripristinare in sicurezza un commit precedente su GitHub: passaggi
+  pratici per annullare le modifiche, ridurre i rischi e tenere stabile il
+  progetto.
 pubDate: 2026-03-13T10:22:25.014Z
 heroImage: >-
   https://cdnimg.co/66a41ce6-7698-4d58-8459-ed7623e4e974/20d1ffa8-f35c-4d2e-b78b-a218c1bead41/github-revert-to-previous-commit-technical-illustration.jpg

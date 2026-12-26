@@ -1,9 +1,8 @@
 ---
 title: Una guida pragmatica al data center mapping
 description: >-
-  Padroneggia il data center mapping con questa guida. Impara a modellare,
-  visualizzare e rendere operativa la tua infrastruttura per compliance,
-  sicurezza e scalabilità.
+  Guida al data center mapping: come modellare, visualizzare e rendere operativa
+  la tua infrastruttura per compliance, sicurezza e scalabilità.
 pubDate: 2026-03-17T09:46:14.183Z
 heroImage: >-
   https://cdnimg.co/66a41ce6-7698-4d58-8459-ed7623e4e974/9a2f3fb2-64fb-4790-a71d-8cd21a02e6f4/data-center-mapping-data-mapping.jpg

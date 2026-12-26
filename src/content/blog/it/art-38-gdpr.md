@@ -1,9 +1,8 @@
 ---
 title: 'Art. 38 GDPR: una guida per tech leader e founder'
 description: >-
-  Una guida pragmatica all'Art. 38 GDPR. Scopri l'autonomia del DPO, le risorse
-  necessarie e le regole sui conflitti di interesse per SaaS, startup e aziende
-  guidate dall'AI.
+  Guida all’Art. 38 GDPR: autonomia del DPO, risorse necessarie e conflitti di
+  interesse, per SaaS, startup e aziende che usano l’AI.
 pubDate: 2026-04-16T09:11:21.248Z
 heroImage: >-
   https://cdnimg.co/66a41ce6-7698-4d58-8459-ed7623e4e974/ede36dac-d40d-4cbd-9d4a-4a487e5adc66/art-38-gdpr-doodle-guide.jpg

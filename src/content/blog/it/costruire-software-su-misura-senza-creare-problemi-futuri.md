@@ -1,10 +1,8 @@
 ---
-title: Costruire software su misura senza creare problemi
+title: Costruire software su misura senza creare problemi futuri
 description: >-
-  Il software su misura può diventare un vantaggio competitivo oppure un
-  problema nel tempo. In questo articolo raccontiamo come affrontiamo lo
-  sviluppo software su misura in Devisia, riducendo la complessità e curando
-  manutenibilità e sicurezza.
+  Il software su misura può essere un vantaggio o diventare un problema: come lo
+  sviluppiamo in Devisia, curando semplicità, manutenibilità e sicurezza.
 translationSlug: building-custom-software-without-building-future-problems
 pubDate: 2026-01-04T00:00:00.000Z
 author: Stefano Chermaz

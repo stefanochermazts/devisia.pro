@@ -1,9 +1,8 @@
 ---
 title: Privacy by Design GDPR per engineering leader
 description: >-
-  Una guida pratica alla Privacy by Design nel GDPR. Scopri come implementare
-  controlli di engineering, pattern architetturali e governance dell’AI per una
-  compliance duratura.
+  Privacy by Design nel GDPR: come implementare controlli di engineering,
+  pattern architetturali e governance dell’AI per una compliance duratura.
 pubDate: 2026-02-22T10:51:12.813Z
 heroImage: >-
   https://cdnimg.co/66a41ce6-7698-4d58-8459-ed7623e4e974/0536c422-deec-4977-bbc8-1f0a656790fe/gdpr-privacy-by-design-doodle-sign.jpg

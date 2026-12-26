@@ -1,5 +1,5 @@
 ---
-title: 'Privacy by Design e by Default: guida tecnica per engineering team'
+title: 'Privacy by Design e by Default: guida per team tecnici'
 description: >-
   Implementa la privacy by design e by default con una guida pragmatica. Scopri
   pattern architetturali e strategie GDPR per software moderni, SaaS e sistemi

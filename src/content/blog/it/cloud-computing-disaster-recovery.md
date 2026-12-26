@@ -1,9 +1,8 @@
 ---
 title: 'Disaster recovery nel cloud computing: guida pragmatica'
 description: >-
-  Una guida pragmatica al disaster recovery nel cloud computing. Scopri come
-  progettare, implementare e testare architetture resilienti per applicazioni
-  SaaS e AI moderne.
+  Guida al disaster recovery nel cloud computing: come progettare, implementare
+  e testare architetture resilienti per applicazioni SaaS e AI moderne.
 pubDate: 2026-02-25T09:32:36.225Z
 heroImage: >-
   https://cdnimg.co/66a41ce6-7698-4d58-8459-ed7623e4e974/40f71004-ef00-4f71-b837-a091575ad5eb/cloud-computing-disaster-recovery-tech-illustration.jpg

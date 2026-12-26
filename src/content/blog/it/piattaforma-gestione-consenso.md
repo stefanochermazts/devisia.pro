@@ -1,9 +1,8 @@
 ---
-title: 'La tua Consent Management Platform: un approccio architetturale'
+title: 'Consent Management Platform: un approccio architetturale'
 description: >-
-  Una guida autorevole 2026 alla tua consent management platform. Scopri come
-  gestire la privacy dei dati, garantire la compliance e costruire fiducia
-  duratura con gli utenti.
+  Consent management platform, guida 2026: come gestire la privacy dei dati,
+  garantire la compliance e costruire fiducia duratura con gli utenti.
 pubDate: 2026-03-29T09:33:29.856Z
 heroImage: >-
   https://cdnimg.co/66a41ce6-7698-4d58-8459-ed7623e4e974/50bb7f73-366d-4c72-a0e9-cca2cd1ea140/consent-management-platform-office-supplies.jpg

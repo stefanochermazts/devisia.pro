@@ -1,9 +1,8 @@
 ---
-title: 'Git: come annullare le modifiche locali — padroneggialo oggi'
+title: 'Git: come annullare le modifiche locali in sicurezza'
 description: >-
-  Git: come annullare le modifiche locali — padroneggia con sicurezza come
-  annullare le modifiche locali in Git nel 2026. Questa guida copre le modifiche
-  non messe in stage, messe in stage e commitate usando
+  Come annullare in sicurezza le modifiche locali in Git: file non in stage,
+  modifiche in stage e commit locali non ancora pushati.
 pubDate: 2026-04-12T10:57:10.949Z
 heroImage: >-
   https://cdnimg.co/66a41ce6-7698-4d58-8459-ed7623e4e974/9c32ea8f-6ef5-4fa2-8cc3-94ee73dd0b94/git-how-to-revert-local-changes-git-tutorial.jpg

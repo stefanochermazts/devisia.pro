@@ -1,5 +1,5 @@
 ---
-title: Integrazione dei sistemi IT per un’architettura digitale moderna
+title: Integrazione dei sistemi IT per un’architettura moderna
 description: >-
   Scopri come integrare i sistemi IT con questa guida per leader B2B: pattern
   architetturali, gestione del rischio e best practice per software scalabili.

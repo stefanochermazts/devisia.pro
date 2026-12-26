@@ -1,9 +1,8 @@
 ---
-title: Una guida moderna alla protezione dei dati e alla privacy in
+title: 'Protezione dei dati e privacy nel software: guida moderna'
 description: >-
-  Una guida pragmatica alla protezione dei dati e alla privacy per i leader B2B.
-  Scopri come implementare la privacy by design, orientarti tra le normative e
-  mettere in sicurezza i sistemi AI moderni.
+  Guida alla protezione dei dati e alla privacy per leader B2B: privacy by
+  design, normative da conoscere e sicurezza dei sistemi AI moderni.
 pubDate: 2026-03-20T09:03:51.163Z
 heroImage: >-
   https://cdnimg.co/66a41ce6-7698-4d58-8459-ed7623e4e974/774676bf-e743-407e-ac3b-154af780ddc5/data-protection-and-privacy-abstract-design.jpg

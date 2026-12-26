@@ -1,9 +1,8 @@
 ---
 title: 'Il Data Protection Officer: una guida architetturale'
 description: >-
-  Una guida pratica per founder e CTO sul ruolo del Data Protection Officer:
-  quando serve davvero e come integrarlo nei processi di engineering e nella
-  governance dell’AI.
+  Il ruolo del Data Protection Officer per founder e CTO: quando serve davvero e
+  come integrarlo nei processi di engineering e nella governance dell’AI.
 pubDate: 2026-02-06T07:47:07.071Z
 heroImage: >-
   https://cdn.outrank.so/66a41ce6-7698-4d58-8459-ed7623e4e974/95a83f28-21d8-4916-9a39-8d0234f267f3/data-protection-officer-concept-sketch.jpg

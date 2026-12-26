@@ -1,9 +1,8 @@
 ---
 title: Programma di Fleet Management per CTO e leader
 description: >-
-  Costruisci un programma di fleet management sicuro ed efficiente. Questa guida
-  illustra architettura, AI, conformità (GDPR, NIS2) e KPI per CTO e product
-  leader.
+  Come costruire un programma di fleet management sicuro ed efficiente:
+  architettura, AI, conformità a GDPR e NIS2 e KPI per CTO e product leader.
 pubDate: 2026-04-15T08:37:57.208Z
 heroImage: >-
   https://cdnimg.co/66a41ce6-7698-4d58-8459-ed7623e4e974/e48759e5-70a7-43aa-b013-957815153aa2/fleet-management-program-fleet-management.jpg

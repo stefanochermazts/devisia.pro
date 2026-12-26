@@ -1,9 +1,8 @@
 ---
-title: 'Smart Mobility World: insight del CTO e strategia 2026'
+title: 'Smart mobility: architettura, AI e strategia 2026 per CTO'
 description: >-
-  Esplora il mondo della smart mobility dal punto di vista di un CTO. La nostra
-  guida copre stack tecnologici essenziali, architetture AI, rischi di business
-  e pattern di engineering.
+  La smart mobility dal punto di vista di un CTO: stack tecnologici essenziali,
+  architetture AI, rischi di business e pattern di engineering.
 pubDate: 2026-04-13T09:03:48.929Z
 heroImage: >-
   https://cdnimg.co/66a41ce6-7698-4d58-8459-ed7623e4e974/273663fd-bbb2-4283-85a9-b0e248fb83d3/smart-mobility-world-automotive-design.jpg

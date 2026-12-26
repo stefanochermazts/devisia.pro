@@ -1,9 +1,8 @@
 ---
-title: 'Architettura di un’app di Mobile Banking: un approccio pragmatico'
+title: 'Architettura di un’app di mobile banking: guida pragmatica'
 description: >-
-  Scopri la nostra guida alle app bancarie mobile. Impara a progettare
-  applicazioni finanziarie sicure, conformi e scalabili grazie a insight
-  architetturali pensati per i leader B2B.
+  Guida alle app di mobile banking per leader B2B: come progettare applicazioni
+  finanziarie sicure, conformi e scalabili, a partire dall’architettura.
 pubDate: 2026-02-03T07:10:34.302Z
 heroImage: >-
   https://cdn.outrank.so/66a41ce6-7698-4d58-8459-ed7623e4e974/5bd365ab-9789-4fce-9127-51ba472a0777/mobile-apps-banking-banking-architecture.jpg

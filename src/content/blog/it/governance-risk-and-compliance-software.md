@@ -1,5 +1,5 @@
 ---
-title: 'Software di Governance, Risk e Compliance: un'
+title: 'Software GRC: guida a governance, risk e compliance'
 description: >-
   Scopri il software di governance, risk e compliance dal punto di vista
   ingegneristico. Impara a scegliere, integrare e valorizzare le piattaforme

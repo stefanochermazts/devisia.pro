@@ -1,9 +1,8 @@
 ---
-title: 'As-Is To-Be Analysis: un blueprint pragmatico per il system'
+title: 'Analisi As-Is To-Be: guida alla modernizzazione dei sistemi'
 description: >-
-  As-is e to-be analysis: mappa lo stato attuale, progetta un’architettura
-  pronta per il futuro e accelera la modernizzazione dei sistemi. Una guida
-  sintetica per CTO.
+  Analisi As-Is e To-Be: mappa lo stato attuale, progetta un’architettura pronta
+  per il futuro e accelera la modernizzazione dei sistemi. Guida per CTO.
 pubDate: 2026-01-31T07:15:06.279Z
 heroImage: >-
   https://cdn.outrank.so/66a41ce6-7698-4d58-8459-ed7623e4e974/5d3ed553-775e-4e2f-b002-a58985b1ad33/as-is-e-to-be-analysis-blueprint.jpg

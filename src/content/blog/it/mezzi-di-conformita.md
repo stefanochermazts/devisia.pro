@@ -1,9 +1,8 @@
 ---
 title: Guida per tech leader ai Means of Compliance
 description: >-
-  Approfondisci i means of compliance per GDPR, NIS2 e AI. Questa guida aiuta i
-  tech leader a progettare, documentare e mantenere sistemi in grado di
-  rispondere ai requisiti normativi moderni.
+  Means of compliance per GDPR, NIS2 e AI: come progettare, documentare e
+  mantenere sistemi in grado di rispondere ai requisiti normativi moderni.
 pubDate: 2026-03-26T08:08:34.751Z
 heroImage: >-
   https://cdnimg.co/66a41ce6-7698-4d58-8459-ed7623e4e974/41ecfa54-eeb4-4c57-ad6a-2e9842f906b4/means-of-compliance-business-guide.jpg

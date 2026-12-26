@@ -1,9 +1,8 @@
 ---
-title: Progettare un sistema avanzato di assistenza alla guida resiliente
+title: 'ADAS: progettare un sistema di assistenza alla guida'
 description: >-
-  Una guida all'Advanced Driver Assistance System per CTO e leader di prodotto.
-  Architettura, modelli AI, conformità safety e trade-off concreti da valutare
-  nel mondo reale.
+  Advanced Driver Assistance System (ADAS), guida per CTO e leader di prodotto:
+  architettura, modelli AI, conformità safety e trade-off concreti.
 pubDate: 2026-04-05T09:32:53.891Z
 heroImage: >-
   https://cdnimg.co/66a41ce6-7698-4d58-8459-ed7623e4e974/b448af3e-f848-4fbd-bcdd-fa4112454e5c/advanced-driver-assistance-system-guide.jpg

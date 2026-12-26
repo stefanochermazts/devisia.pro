@@ -1,9 +1,8 @@
 ---
 title: 'Termini di servizio: una guida per prodotti SaaS e AI'
 description: >-
-  Devi redigere Termini di servizio efficaci per SaaS e AI? La nostra guida
-  copre le clausole chiave, i rischi di compliance e le best practice per
-  founder, CTO e product leader.
+  Come redigere Termini di servizio efficaci per SaaS e AI: clausole chiave,
+  rischi di compliance e best practice per founder, CTO e product leader.
 pubDate: 2026-04-14T08:39:20.757Z
 heroImage: >-
   https://cdnimg.co/66a41ce6-7698-4d58-8459-ed7623e4e974/a5ba3f1b-e580-4097-8b3d-2131c9fefc00/terms-of-service-saas-guide.jpg

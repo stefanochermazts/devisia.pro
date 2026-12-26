@@ -1,9 +1,8 @@
 ---
 title: 'Server-Side Tracking: guida per i leader B2B'
 description: >-
-  Scopri come il server-side tracking migliora l’accuratezza dei dati, supera
-  gli ad blocker e rafforza la compliance. Una guida essenziale per CTO e leader
-  di prodotto.
+  Come il server-side tracking migliora l’accuratezza dei dati, supera gli ad
+  blocker e rafforza la compliance. Guida per CTO e leader di prodotto.
 pubDate: 2026-03-30T10:04:35.870Z
 heroImage: >-
   https://cdnimg.co/66a41ce6-7698-4d58-8459-ed7623e4e974/ad6f48cb-af46-4c52-a01b-8d54b62f0b5e/server-side-tracking-title-graphic.jpg

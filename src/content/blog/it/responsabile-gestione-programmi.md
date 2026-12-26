@@ -1,5 +1,5 @@
 ---
-title: 'Il Program Management Officer: un ruolo chiave per il technical leader'
+title: 'Program Management Officer: il ruolo nei programmi software'
 description: >-
   Scopri il ruolo essenziale del Program Management Officer nel guidare il
   successo di programmi software e AI complessi. Una guida pratica per technical

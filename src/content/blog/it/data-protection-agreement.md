@@ -1,9 +1,8 @@
 ---
-title: 'Accordo sulla protezione dei dati: una guida per i team software'
+title: 'Accordo sulla protezione dei dati: guida per team software'
 description: >-
-  Una guida pratica all'accordo sulla protezione dei dati (DPA) per CTO, founder
-  e engineer. Scopri le clausole chiave, i consigli di negoziazione e le
-  considerazioni sui sistemi di IA.
+  Guida all’accordo sulla protezione dei dati (DPA) per CTO, founder e engineer:
+  clausole chiave, consigli di negoziazione e sistemi di AI.
 pubDate: 2026-04-10T09:48:21.905Z
 heroImage: >-
   https://cdnimg.co/66a41ce6-7698-4d58-8459-ed7623e4e974/f6bea2bc-870e-45ae-af5d-213d35424bf7/data-protection-agreement-sketch-illustration.jpg

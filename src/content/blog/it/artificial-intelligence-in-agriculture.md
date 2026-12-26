@@ -1,9 +1,8 @@
 ---
-title: Guida pragmatica per CTO alla costruzione di sistemi AI in agricoltura
+title: 'Sistemi AI in agricoltura: guida pragmatica per CTO'
 description: >-
-  Sblocca il futuro dell’agricoltura con l’intelligenza artificiale. Questa
-  guida pratica per CTO esplora strategie di implementazione e fattori chiave di
-  successo per il 2026.
+  Intelligenza artificiale in agricoltura: una guida pratica per CTO su
+  strategie di implementazione e fattori chiave di successo nel 2026.
 pubDate: 2026-04-03T09:16:21.084Z
 heroImage: >-
   https://cdnimg.co/66a41ce6-7698-4d58-8459-ed7623e4e974/5b0a7894-e4e9-4213-a2b8-b0da96194758/artificial-intelligence-in-agriculture-agriculture-guide.jpg

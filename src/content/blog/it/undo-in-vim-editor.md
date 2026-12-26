@@ -1,9 +1,8 @@
 ---
 title: 'Undo tree in Vim: guida ai workflow resilienti'
 description: >-
-  Vai oltre il semplice 'u'. Questa guida esplora come padroneggiare l'undo
-  nell'editor Vim, dai rami della cronologia di annullamento alla persistenza
-  dello storico, fino al recupero avanzato basato sul tempo.
+  Oltre il semplice «u»: come usare l’undo tree di Vim, dai rami della
+  cronologia alla persistenza dello storico e al recupero basato sul tempo.
 pubDate: 2026-03-24T09:57:11.458Z
 heroImage: >-
   https://cdnimg.co/66a41ce6-7698-4d58-8459-ed7623e4e974/5644ab81-1165-4233-b9c2-f153d46f43ca/undo-in-vim-editor-tech-drawing.jpg

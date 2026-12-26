@@ -1,9 +1,8 @@
 ---
 title: Guida pratica alla tua Privacy Policy e Cookie Policy
 description: >-
-  Crea una Privacy Policy e una Cookie Policy solide per il tuo SaaS o sistema
-  AI. Questa guida copre GDPR, AI governance e implementazione tecnica per tech
-  leader.
+  Come creare Privacy Policy e Cookie Policy solide per SaaS e sistemi AI: GDPR,
+  AI governance e implementazione tecnica per tech leader.
 pubDate: 2026-03-28T09:08:09.412Z
 heroImage: >-
   https://cdnimg.co/66a41ce6-7698-4d58-8459-ed7623e4e974/10c9347e-b08f-4511-950f-0bdc9ec5dce9/privacy-and-cookies-policy-policy-guide.jpg
