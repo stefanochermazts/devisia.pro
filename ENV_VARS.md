@@ -23,6 +23,14 @@ These values are obtained from your Mailtrap account: https://mailtrap.io/
 
 **Note:** This project currently uses **Mailtrap Email API (Bearer token)** for sending emails from Netlify Functions.
 For backward compatibility, the Bearer token is read from `SMTP_PASS`.
+`SMTP_USER` is unused by the Mailtrap API path. If its Netlify value is the public contact address, Netlify secret scanning fails because that address already appears in the site. `netlify.toml` therefore sets `SECRETS_SCAN_OMIT_KEYS=SMTP_USER`.
+
+### Google Ads (browser, build-time)
+These `PUBLIC_*` values are baked into the Astro build. They are not secrets.
+
+- `PUBLIC_GOOGLE_ADS_ID`: Google Ads account tag (default `AW-17995423794`)
+- `PUBLIC_GOOGLE_ADS_INLINE`: set to `true` so Layout injects gtag.js after marketing consent. `/grazie` needs `window.gtag` to record the lead conversion. Set to `false` only if GTM records that conversion instead. Do not enable both.
+- `PUBLIC_GOOGLE_ADS_LEAD_CONVERSION`: conversion `send_to` value. Devisia and AuditReady currently share `AW-17995423794/qpmdCJyIiZAcELLA8YRD` until a distinct Devisia action is created in Google Ads.
 
 ### Site Configuration
 - `SITE_MANAGER_EMAIL`: Email address that receives contact form notifications (e.g., `stefano.chermaz@gmail.com`)

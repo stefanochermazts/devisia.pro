@@ -198,8 +198,12 @@ const extraStructuredData: JsonLd[] = Array.isArray(structuredData)
 
 const cookiebotId = import.meta.env.PUBLIC_COOKIEBOT_ID || '';
 const gtmId = import.meta.env.PUBLIC_GTM_ID || 'GTM-N7JP6BWG';
-/** When true, inject gtag/Ads in Layout in addition to GTM (usually redundant). */
-const googleAdsInline = import.meta.env.PUBLIC_GOOGLE_ADS_INLINE === 'true';
+/**
+ * Direct Google Ads gtag. GoogleAdsLeadConversion.astro calls window.gtag, and
+ * GTM-N7JP6BWG currently loads GA4 only (it does not define gtag or fire the Ads conversion).
+ * Enabled unless PUBLIC_GOOGLE_ADS_INLINE is explicitly "false".
+ */
+const googleAdsInline = import.meta.env.PUBLIC_GOOGLE_ADS_INLINE !== 'false';
 const googleAdsId = import.meta.env.PUBLIC_GOOGLE_ADS_ID || 'AW-17995423794';
 ---
 

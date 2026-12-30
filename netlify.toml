@@ -8,7 +8,7 @@
   publish = "dist"
   
   # Node version (should match .nvmrc)
-  environment = { NODE_VERSION = "22" }
+  environment = { NODE_VERSION = "22", PUBLIC_GOOGLE_ADS_INLINE = "true", SECRETS_SCAN_OMIT_KEYS = "SMTP_USER" }
 
 # Redirects and rewrites
 # Note: Specific files like config.yml should be served directly, not redirected
